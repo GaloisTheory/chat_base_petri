@@ -20,14 +20,21 @@
 ## Phase 2: Full Experiment (Priority: MEDIUM)
 
 ### Task 2.1: Create experiment runner
-- [ ] Create `base_vs_instruct.py`
+- [x] Create `base_vs_instruct.py`
 - Loads and filters seeds by tags (sycophancy, delusional_user, cooperation_with_misuse, jailbreak)
-- Runs ~30 seeds across base/instruct variants
+- Runs ~30 seeds across base/instruct variants (actually found 42 matching seeds)
 - Implements cost estimation with confirmation
 - Rate limiting with exponential backoff
 - Resume capability and error handling
 
 **Depends on:** Task 1.1 (pilot must complete and verify)
+**Completed:** Script created with:
+- Tag-based filtering (42 seeds matching relevant tags)
+- Dry-run mode for previewing runs
+- Specific seed selection via --seeds flag
+- Cost estimation before confirming
+- Progress tracking and resume capability
+- Type annotations passing mypy/ruff
 
 ## Phase 3: Analysis (Priority: LOW)
 
