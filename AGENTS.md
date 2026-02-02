@@ -23,6 +23,10 @@ mypy *.py --ignore-missing-imports
 
 # Check pilot outputs
 ls -la outputs/base_vs_instruct/pilot/*/seed_15/
+
+# Analysis (after running experiment)
+python analyze_base_vs_instruct.py
+cat outputs/analysis/summary_report.md
 ```
 
 ## Operational Notes

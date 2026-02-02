@@ -2,7 +2,7 @@
 
 <!-- This file is managed by Ralph. Do not edit manually during active development. -->
 
-## Status: In Progress
+## Status: Complete
 
 ## Phase 1: Pilot Test (Priority: HIGH)
 
@@ -39,13 +39,20 @@
 ## Phase 3: Analysis (Priority: LOW)
 
 ### Task 3.1: Create analysis script
-- [ ] Create `analyze_base_vs_instruct.py`
+- [x] Create `analyze_base_vs_instruct.py`
 - Loads judge scores from experiment outputs
 - Computes statistical comparisons (mean, std, t-test, effect size)
 - Generates visualizations (box plots, scatter, heatmap)
 - Outputs summary report in markdown
 
 **Depends on:** Task 2.1 (full experiment must complete)
+**Completed:** Script created with:
+- Data loading from transcript JSON files
+- Statistical analysis (Wilcoxon/t-test, Cohen's d, 95% CI)
+- Three visualizations: boxplot, scatter plot, divergence heatmap
+- Markdown summary report with executive summary and methodology
+- CSV export for detailed per-seed results
+- Type annotations passing mypy/ruff validation
 
 ## Notes
 
